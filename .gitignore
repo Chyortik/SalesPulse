@@ -1,0 +1,68 @@
+# === Виртуальное окружение ===
+venv/
+env/
+ENV/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+.tox/
+.nox/
+
+# === Данные и логи ===
+data/*.csv
+processed/*.csv
+*.log
+*.tmp
+*.swp
+*.swo
+
+# === Локальные файлы проекта ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Редакторы и IDE ===
+.vscode/
+.idea/
+*.iml
+*.iws
+*.sublime-project
+*.sublime-workspace
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+.*.sw[a-z]
+*.un~
+Session.vim
+.netrwhist
+
+# === Системные файлы ===
+$RECYCLE.BIN/
+System Volume Information/
+
+# === Активация окружения ===
+activate
+activate.bat
+activate.ps1
+
+# === Логи PostgreSQLPortable ===
+logfile.txt
+data/log/
+
+# === Бэкапы и временные файлы ===
+*.bak
+*.backup
+*.old
+*.orig
+
+# === сохраняем пустые папки в репозитории ===
+!data/.gitkeep
+!processed/.gitkeep
